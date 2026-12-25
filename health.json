@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "generatedAt": "2026-12-25T07:36:43.110Z",
-  "lastSuccessAt": "2026-12-25T07:36:43.110Z",
+  "generatedAt": "2026-12-25T15:11:24.893Z",
+  "lastSuccessAt": "2026-12-25T15:11:24.893Z",
   "message": "Risk circuit breaker active: max-drawdown"
 }
